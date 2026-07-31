@@ -11,16 +11,6 @@ uv sync
 ollama pull gemma4:31b-cloud
 ```
 
-User information exposed by the `get_user_info` tool is read from these optional environment variables:
-
-- `AGENT_USER_NAME`
-- `AGENT_USER_AGE`
-- `AGENT_USER_PROFESSION`
-- `AGENT_USER_COMPANY`
-- `AGENT_USER_EDUCATION`
-
-Unset values are returned as `Not configured`.
-
 ## Run
 
 ```powershell
